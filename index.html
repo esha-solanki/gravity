@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gravity Brew Cafe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="#" class="logo">☕ Gravity Brew</a>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="particles" id="particles"></div>
+
+    <section id="hero">
+        <div class="hero-content" data-parallax>
+            <h1>Where Coffee<br>Defies Gravity</h1>
+            <p>Experience the perfect blend of rich flavors and surreal aesthetics.</p>
+            <a href="#menu" class="btn">View Menu</a>
+        </div>
+        <div class="hero-image-container" data-parallax-reverse>
+            <svg class="floating-cup" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <path d="M40 80 Q100 220 160 80 Z" fill="#fff"/>
+                <ellipse cx="100" cy="80" rx="60" ry="15" fill="#f5f5f5"/>
+                <ellipse cx="100" cy="80" rx="55" ry="12" fill="#3e2723"/>
+                <path d="M150 100 C 190 100, 190 140, 140 140" fill="none" stroke="#fff" stroke-width="15" stroke-linecap="round"/>
+            </svg>
+            <div class="floating-element el1">✨</div>
+            <div class="floating-element el2">☕</div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="about-text scroll-fade">
+            <h2 class="section-title" style="text-align: left;">Our Story</h2>
+            <p>At Gravity Brew, we believe that a great cup of coffee should elevate your senses. Founded in 2024, our cafe combines specialty roasts with an immersive, gravity-defying aesthetic.</p>
+            <p>Every element in our space is designed to make you feel light, inspired, and energized.</p>
+        </div>
+        <div class="glass-card scroll-fade">
+            Floating Perfection<br><span style="font-size:1rem; font-weight:normal;">100% Arabica, Zero Gravity.</span>
+        </div>
+    </section>
+
+    <section id="menu">
+        <h2 class="section-title">Anti-Gravity Menu</h2>
+        <div class="menu-grid">
+            <div class="menu-item scroll-fade">
+                <div class="menu-icon">☕</div>
+                <h3>Nebula Espresso</h3>
+                <p>Rich, dark roast with notes of dark chocolate and cosmic dust.</p>
+                <div class="price">$4.50</div>
+            </div>
+            <div class="menu-item scroll-fade">
+                <div class="menu-icon">🥛</div>
+                <h3>Levitating Latte</h3>
+                <p>Smooth espresso swirled with frothy oat milk and caramel.</p>
+                <div class="price">$5.50</div>
+            </div>
+            <div class="menu-item scroll-fade">
+                <div class="menu-icon">🥐</div>
+                <h3>Weightless Pastry</h3>
+                <p>Flaky croissant filled with almond cream that melts in your mouth.</p>
+                <div class="price">$4.00</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2 class="section-title">Atmosphere</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item scroll-fade" style="background: #e7dac8;">🪴</div>
+            <div class="gallery-item scroll-fade" style="background: #d6c6b3;">🛋️</div>
+            <div class="gallery-item scroll-fade" style="background: #c5b29f;">🍰</div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="contact-info scroll-fade">
+            <h2 class="section-title" style="text-align: left;">Float On Over</h2>
+            <p><strong>Address:</strong> 123 Cosmic Avenue, Orbit City</p>
+            <p><strong>Email:</strong> esolanki009@gmail.com</p>
+            <div style="height:200px; background:#ddd; border-radius:15px; margin-top:20px; display:flex; align-items:center; justify-content:center; color:#777;">Map Location</div>
+        </div>
+        <div class="contact-form scroll-fade">
+            <form onsubmit="event.preventDefault(); alert('Message sent!');">
+                <div class="form-group"><input type="text" placeholder="Your Name" required></div>
+                <div class="form-group"><input type="email" placeholder="Your Email" required></div>
+                <div class="form-group"><textarea placeholder="Your Message" rows="5" required></textarea></div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Gravity Brew Cafe. Where Coffee Defies Gravity.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
